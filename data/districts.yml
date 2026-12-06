@@ -1099,7 +1099,7 @@ districts:
     name:
       km: អង្គរជ័យ
       latin: Angkor Chey
-      ungegn: Ǎngkô Chei
+      ungegn: Ǎngkô Chĕi
     administrative_unit:
       km: ស្រុក
       latin: Srok
@@ -1331,7 +1331,7 @@ districts:
     name:
       km: កោះធំ
       latin: Kaoh Thum
-      ungegn: Kăh Thŏm
+      ungegn: Kăh Thǒm
     administrative_unit:
       km: ស្រុក
       latin: Srok
@@ -1351,7 +1351,7 @@ districts:
     name:
       km: លើកដែក
       latin: Leuk Daek
-      ungegn: Loek Daek
+      ungegn: Loek Daêk
     administrative_unit:
       km: ស្រុក
       latin: Srok
@@ -1371,7 +1371,7 @@ districts:
     name:
       km: ល្វាឯម
       latin: Lvea Aem
-      ungegn: Lvia Aem
+      ungegn: Lvia Aêm
     administrative_unit:
       km: ស្រុក
       latin: Srok
@@ -1491,7 +1491,7 @@ districts:
     name:
       km: សំពៅពូន
       latin: Sampeou Poun
-      ungegn: Sǎmpoeu Puan
+      ungegn: Sǎmpŏu Puan
     administrative_unit:
       km: ក្រុង
       latin: Krong
@@ -2787,7 +2787,7 @@ districts:
       en: District
       ungegn: Srŏk
     links:
-      wikipedia: https://en.wikipedia.org/wiki/Ta_Veaeng
+      wikipedia: https://en.wikipedia.org/wiki/Ta_Veng
     geodata:
       lat: '14.0472873'
       long: '107.1080429'
@@ -2952,7 +2952,7 @@ districts:
     name:
       km: សៀមរាប
       latin: Siem Reap
-      ungegn: Siĕm Réab
+      ungegn: Siam Riap
     administrative_unit:
       km: ក្រុង
       latin: Krong
@@ -3261,7 +3261,7 @@ districts:
     name:
       km: ចន្ទ្រា
       latin: Chantrea
-      ungegn: Chântréa
+      ungegn: Chăntria
     administrative_unit:
       km: ស្រុក
       latin: Srok
@@ -3281,7 +3281,7 @@ districts:
     name:
       km: កំពង់រោទិ៍
       latin: Kampong Rou
-      ungegn: Kâmpóng Roŭt
+      ungegn: Kǎmpǒng Ro
     administrative_unit:
       km: ស្រុក
       latin: Srok
@@ -3720,7 +3720,7 @@ districts:
     name:
       km: កែប
       latin: Kep
-      ungegn: Kaep
+      ungegn: Kaêp
     administrative_unit:
       km: ក្រុង
       latin: Krong

@@ -4,7 +4,7 @@ provinces:
     name:
       km: បន្ទាយមានជ័យ
       latin: Banteay Meanchey
-      ungegn: Bǎntiay Mian Chĕi
+      ungegn: Bǎnteay Mean Chĕi
     administrative_unit:
       km: ខេត្ត
       latin: Khaet
@@ -109,7 +109,7 @@ provinces:
     name:
       km: កំពង់ធំ
       latin: Kampong Thom
-      ungegn: Kǎmpǒng Thǒm
+      ungegn: Kǎmpǒng Thŭm
     administrative_unit:
       km: ខេត្ត
       latin: Khaet
@@ -234,7 +234,7 @@ provinces:
     name:
       km: ភ្នំពេញ
       latin: Phnom Penh
-      ungegn: Phnǒm Penh
+      ungegn: Phnŭm Penh
     administrative_unit:
       km: រាជធានី
       latin: Reach Theani
@@ -255,7 +255,7 @@ provinces:
     name:
       km: ព្រះវិហារ
       latin: Preah Vihear
-      ungegn: Preăh Vihia
+      ungegn: Preăh Vĭhea
     administrative_unit:
       km: ខេត្ត
       latin: Khaet
@@ -339,7 +339,7 @@ provinces:
     name:
       km: សៀមរាប
       latin: Siem Reap
-      ungegn: Siam Riap
+      ungegn: Siem Reap
     administrative_unit:
       km: ខេត្ត
       latin: Khaet
@@ -381,7 +381,7 @@ provinces:
     name:
       km: ស្ទឹងត្រែង
       latin: Stung Treng
-      ungegn: Stuĕng Traeng
+      ungegn: Stuĕng Traêng
     administrative_unit:
       km: ខេត្ត
       latin: Khaet
@@ -402,7 +402,7 @@ provinces:
     name:
       km: ស្វាយរៀង
       latin: Svay Rieng
-      ungegn: Svay Riang
+      ungegn: Svay Rieng
     administrative_unit:
       km: ខេត្ត
       latin: Khaet
@@ -423,7 +423,7 @@ provinces:
     name:
       km: តាកែវ
       latin: Takéo
-      ungegn: Ta Kaew
+      ungegn: Ta Kaêw
     administrative_unit:
       km: ខេត្ត
       latin: Khaet
@@ -444,7 +444,7 @@ provinces:
     name:
       km: ឧត្តរមានជ័យ
       latin: Oddar Meanchey
-      ungegn: Ŭdâ Mian Chĕi
+      ungegn: Ŭtdâ Mean Chĕi
     administrative_unit:
       km: ខេត្ត
       latin: Khaet
@@ -465,7 +465,7 @@ provinces:
     name:
       km: កែប
       latin: Kep
-      ungegn: Kaep
+      ungegn: Kaêp
     administrative_unit:
       km: ខេត្ត
       latin: Khaet
@@ -486,7 +486,7 @@ provinces:
     name:
       km: ប៉ៃលិន
       latin: Pailin
-      ungegn: Pai Lĭn
+      ungegn: Pailĭn
     administrative_unit:
       km: ខេត្ត
       latin: Khaet
